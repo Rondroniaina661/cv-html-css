@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100b20">
+    <meta name="description" content="Portfolio d’Andrianarison Rondroniaina Vivianah : son parcours, sa vision d’avenir dans les logiciels embarqués et son rêve de découvrir le Japon.">
+    <title>Andrianarison Rondroniaina Vivianah — Portfolio</title>
+    <link rel="stylesheet" href="1-style.css">
+</head>
+<body>
+    <canvas id="sky" aria-hidden="true"></canvas>
+
+    <button id="theme-btn" class="theme-btn" type="button" aria-label="Thème clair" aria-pressed="false">
+        <span aria-hidden="true">☀</span>
+    </button>
+
+    <div class="cv-container">
+        <aside class="sidebar" aria-label="Présentation et coordonnées">
+            <header class="identity">
+                <img src="Rondroniaina.png" alt="Portrait d’Andrianarison Rondroniaina Vivianah" class="photo">
+
+                <p class="eyebrow">Portfolio · cap sur demain</p>
+                <h1>Andrianarison Rondroniaina Vivianah</h1>
+            </header>
+
+            <a href="CV_Rondroniaina.pdf" download class="download-btn">
+                <span aria-hidden="true">↓</span>
+                Télécharger mon CV
+            </a>
+
+            <section class="sidebar-section" aria-labelledby="contact-title">
+                <h2 id="contact-title">Contact</h2>
+                <address class="contact-list">
+                    <a href="mailto:rondroniainaviviane@gmail.com">
+                        <span class="contact-icon" aria-hidden="true">@</span>
+                        rondroniainaviviane@gmail.com
+                    </a>
+                    <a href="tel:+261322600312">
+                        <span class="contact-icon" aria-hidden="true">☎</span>
+                        +261 32 26 003 12
+                    </a>
+                    <p><span class="contact-icon" aria-hidden="true">⌖</span> Antananarivo, Madagascar</p>
+                </address>
+            </section>
+
+            <section class="sidebar-section" aria-labelledby="skills-title">
+                <h2 id="skills-title">Compétences actuelles</h2>
+                <div class="skill">
+                    <div class="skill-label"><span>HTML</span><span aria-hidden="true">90%</span></div>
+                    <div class="bar" role="meter" aria-label="HTML" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90">
+                        <div class="progress html"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-label"><span>CSS</span><span aria-hidden="true">85%</span></div>
+                    <div class="bar" role="meter" aria-label="CSS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85">
+                        <div class="progress css"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-label"><span>JavaScript</span><span aria-hidden="true">75%</span></div>
+                    <div class="bar" role="meter" aria-label="JavaScript" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75">
+                        <div class="progress js"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-label"><span>Git &amp; GitHub</span><span aria-hidden="true">80%</span></div>
+                    <div class="bar" role="meter" aria-label="Git et GitHub" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">
+                        <div class="progress git"></div>
+                    </div>
+                </div>
+            </section>
+        </aside>
+
+        <main class="content">
+            <section class="content-section vision-section" aria-labelledby="vision-title">
+                <p class="eyebrow">Ma vision à cinq ans</p>
+                <div class="vision-card">
+                    <p class="vision-label">Mon objectif professionnel</p>
+                    <h2 id="vision-title">Concevoir les technologies de demain</h2>
+                    <p class="vision-copy">Dans cinq ans, je souhaite être ingénieure en logiciels embarqués et travailler à la NASA. C’est une ambition qui guide mon parcours, pas un poste que j’occupe aujourd’hui.</p>
+                    <div class="vision-tags" aria-label="Centres d’intérêt pour l’avenir">
+                        <span class="vision-tag">Logiciels embarqués</span>
+                        <span class="vision-tag">Exploration spatiale</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" aria-labelledby="profile-title">
+                <h2 id="profile-title">Ce qui m’anime</h2>
+                <p class="lead">Étudiante passionnée par le développement web, les mathématiques et les nouvelles technologies. Cette curiosité nourrit mon envie d’apprendre et mon intérêt pour l’ingénierie logicielle.</p>
+            </section>
+
+            <section class="content-section" aria-labelledby="education-title">
+                <h2 id="education-title">Formation</h2>
+                <article class="item">
+                    <div class="item-heading">
+                        <h3>Licence en Génie Logiciel</h3>
+                        <span class="date">2027 - 2028</span>
+                    </div>
+                    <p>ISPM (Institut Supérieur Polytechnique de Madagascar)</p>
+                </article>
+            </section>
+
+            <section class="content-section" aria-labelledby="experience-title">
+                <h2 id="experience-title">Expériences</h2>
+                <article class="item">
+                    <div class="item-heading">
+                        <h3>Développeur Front-End</h3>
+                        <span class="date">2024</span>
+                    </div>
+                    <p>Création de sites web responsives.</p>
+                </article>
+            </section>
+
+            <section class="content-section travel-section" aria-labelledby="travel-title">
+                <h2 id="travel-title">Un rêve à explorer</h2>
+                <p class="travel-copy"><strong>Découvrir le Japon</strong> fait aussi partie de mes envies pour l’avenir : voyager, visiter le pays et m’ouvrir à une nouvelle culture.</p>
+            </section>
+
+            <section class="content-section" aria-labelledby="languages-title">
+                <h2 id="languages-title">Langues</h2>
+                <p>Français, Anglais</p>
+            </section>
+
+            <section class="content-section" aria-labelledby="projects-title">
+                <h2 id="projects-title">Projets</h2>
+                <p class="project-count"><span id="counter">0</span> <span id="project-label">projets renseignés</span></p>
+                <p class="projects-note">Les projets seront présentés ici au fur et à mesure de leur réalisation.</p>
+            </section>
+
+            <section class="content-section clock-section" aria-labelledby="clock-title">
+                <h2 id="clock-title">Heure actuelle</h2>
+                <time id="clock" aria-live="off"></time>
+            </section>
+        </main>
+    </div>
+
+    <footer class="portfolio-footer">
+        <p class="footer-signature">@2026 future embedded software engineer</p>
+        <nav class="social-links" aria-label="Réseaux sociaux">
+            <a href="https://github.com/Rondroniaina661" target="_blank"
+               rel="noopener noreferrer" aria-label="GitHub">
+                <svg aria-hidden="true" focusable="false" width="30" height="30" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/andrianarison-rondroniaina-vivianah-500114455/" target="_blank"
+               rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg aria-hidden="true" focusable="false" width="30" height="30" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.123 2.062 2.062 0 0 1 0 4.123zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+            </a>
+        </nav>
+    </footer>
+
+    <script src="2-script.js"></script>
+</body>
+</html>
